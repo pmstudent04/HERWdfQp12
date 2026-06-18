@@ -1,164 +1,163 @@
-# 🚗🌌 Vehicle Service API
+# Vehicle Service App
 
-> *From API contract to running service — your mission, should you choose to accept it.*
-
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![REST](https://img.shields.io/badge/REST-API-orange?style=for-the-badge)
-![JWT](https://img.shields.io/badge/Auth-JWT-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+A Python CLI application that exercises every endpoint of the **Vehicle Service API** using the auto-generated **Vehicle Service Collection SDK**.
 
 ---
 
-<p align="center">
-  <img src="https://voyager.postman.com/illustration/postman-galaxy-illustration.svg" 
-       alt="Postman Galaxy" 
-       width="480"
-       onerror="this.style.display='none'"/>
-</p>
-
----
-
-## 🛸 Overview
-
-This repository is your launchpad for learning how modern APIs are designed, documented, and built. It contains a **Postman Collection** that acts as the single source of truth — the *API design contract* — for a RESTful Vehicle Service. Your goal is to study that contract and implement a working service that satisfies it.
-
-The collection defines the full lifecycle of a `vehicle` resource:
-
-| Operation | Method | Path | Description |
-|-----------|--------|------|-------------|
-| Create | `POST` | `/vehicles` | Register a new vehicle |
-| Retrieve all | `GET` | `/vehicles` | List all vehicles |
-| Retrieve one | `GET` | `/vehicles/:id` | Fetch a single vehicle by ID |
-| Update | `PATCH` | `/vehicles/:id` | Modify a vehicle's attributes |
-| Delete | `DELETE` | `/vehicles/:id` | Remove a vehicle from the system |
-
-Authentication is handled via **JWT Bearer tokens** (HS256 algorithm). All required token details — including the signing secret and sample payload — are embedded in the collection's authorization configuration.
-
----
-
-## 📂 Repository Structure
+## Project Structure
 
 ```
 .
-├── postman/
-│   └── Vehicle_Service_Collection_postman_collection.json   # API design contract
-├── app/
-│   └── ...                                                  # Your Python implementation lives here
-└── README.md
+├── app.py                  # Main application / CRUD demo
+├── requirements.txt        # Runtime dependencies
+├── index.yaml              # OpenAPI 3.0 specification
+└── postman/
+    ├── collections/
+    │   ├── Vehicle Service Collection/
+    │   └── Vehicle Service QA Testing Collection/
+    ├── environments/
+    └── sdks/
+        └── Collections SDKs/
+            └── Vehicle Service Collection/
+                └── python/          # Generated SDK (source)
 ```
 
-> The `app/` directory is where you will build your implementation. Its contents are intentionally left open — the collection defines *what* the service must do; how you build it is up to you.
+---
+
+## Prerequisites
+
+| Requirement | Version |
+|-------------|---------|
+| Python      | ≥ 3.9   |
+| pip         | any     |
 
 ---
 
-## 🗺️ The API Contract
+## Installation
 
-The Postman Collection is the authoritative specification for this project. It contains:
+```bash
+# 1. Clone the repository (if you haven't already)
+git clone <repo-url>
+cd <repo-folder>
 
-- **Request definitions** — HTTP methods, URL paths, headers, and body schemas
-- **Example responses** — both successful outcomes and error cases, with appropriate HTTP status codes
-- **Authentication config** — a pre-configured JWT setup you can use against your running service
-- **Environment variable** — `{{baseUrl}}` which you will point at your locally running service
+# 2. (Recommended) Create and activate a virtual environment
+python -m venv .venv
+# Windows
+.venv\Scripts\activate
+# macOS / Linux
+source .venv/bin/activate
 
-Treat the collection the way an engineer treats an OpenAPI spec: your implementation is correct when all requests in the collection return responses that match the documented examples.
+# 3. Install runtime dependencies
+pip install -r requirements.txt
+```
 
-### Response Codes to Implement
-
-| Code | Meaning |
-|------|---------|
-| `200 OK` | Successful retrieval |
-| `201 Created` | Vehicle successfully created |
-| `204 No Content` | Vehicle successfully deleted |
-| `400 Bad Request` | Missing or invalid request attribute |
-| `404 Not Found` | Vehicle ID does not exist |
-| `409 Conflict` | A vehicle with the same VIN already exists |
-| `500 Internal Server Error` | Unexpected server-side failure |
+> **Note:** The SDK itself is loaded directly from `postman/sdks/…/python/src` — no separate install step is needed.
 
 ---
 
-## 🔐 Authentication
+## Configuration
 
-All endpoints are protected by **API Key** authentication. The API Key must be handled securely, never stored plaintext in the contents of this repo.
+The app reads two optional environment variables:
 
----
+| Variable | Default | Description |
+|---|---|---|
+| `VEHICLE_SERVICE_BASE_URL` | `http://localhost:3000` | Base URL of the running Vehicle Service API |
+| `VEHICLE_SERVICE_API_KEY`  | *(empty)*              | API key, if the server requires one |
 
-## 🚀 Getting Started
+Set them before running:
 
-### Prerequisites
+```bash
+# Windows (PowerShell)
+$env:VEHICLE_SERVICE_BASE_URL = "http://localhost:3000"
+$env:VEHICLE_SERVICE_API_KEY  = "your-api-key"
 
-- [Postman](https://www.postman.com/downloads/) (desktop agent recommended)
-- Python 3.x
-- Basic familiarity with REST APIs and HTTP
-
-### Workflow
-
-1. **Import the collection** into Postman and explore each request, its expected body, and its documented responses.
-2. **Set up your environment** in Postman — create a new Environment and define `baseUrl` to point at your local server (e.g., `http://localhost:5000`).
-3. **Build your service** in the `app/` directory. Use an LLM agent or your preferred tooling — the collection is a great prompt artifact.
-4. **Run the collection** against your running service and verify that each request returns the expected response.
-
----
-
-## 🤖 Using an LLM Agent
-
-A core goal of this project is hands-on practice going **from API design to implementation with the help of an AI coding agent**. The Postman Collection is an excellent input for an agent — it precisely describes resources, methods, payloads, and expected behavior.
-
-Some things worth exploring as you work:
-
-- How well does the agent interpret the collection as a specification?
-- What do you need to provide beyond the collection to get a useful result?
-- How do you validate that the generated code actually satisfies the contract?
-- What happens when the agent makes assumptions the collection leaves open?
-
-There are no prescribed steps here — experimentation and reflection are part of the learning.
+# macOS / Linux
+export VEHICLE_SERVICE_BASE_URL="http://localhost:3000"
+export VEHICLE_SERVICE_API_KEY="your-api-key"
+```
 
 ---
 
-## 📬 Working with the Collection in Postman
+## Running the App
 
-<p align="center">
-  <img src="https://voyager.postman.com/illustration/postman-loves-your-workflow-illustration.svg"
-       alt="Postman workflow illustration"
-       width="420"
-       onerror="this.style.display='none'"/>
-</p>
+```bash
+python app.py
+```
 
-Postman makes it easy to explore the contract before you write a single line of code:
+The demo will:
 
-- Use the **Examples** saved on each request to understand expected inputs and outputs
-- Use the **Mock Server** feature to simulate the API before your implementation is ready
-- Use **Collection Runner** to execute all requests in sequence against your live service
-- Use the built-in **Authorization** tab to inspect the JWT configuration
-
----
-
-## 🌌 Vehicle Data Model
-
-Each vehicle resource contains the following fields:
-
-| Field | Type | Description |
-|-------|------|-------------|
-| `id` | integer | Auto-assigned unique identifier |
-| `nickName` | string | A friendly name for the vehicle |
-| `vin` | string | Vehicle Identification Number (must be unique) |
-| `make` | string | Manufacturer (e.g., `Mercury`, `Nissan`) |
-| `model` | string | Model name (e.g., `Villager`, `Cube`) |
-| `year` | string | Model year |
-| `miles` | integer | Current odometer reading |
-
-The `vin` field serves as the natural uniqueness constraint — the service must reject attempts to register a duplicate VIN.
+1. **List** all existing vehicles (`GET /vehicles`)
+2. **Create** a new vehicle (`POST /vehicles`)
+3. **Retrieve** the newly created vehicle (`GET /vehicles/{id}`)
+4. **Update** the vehicle's mileage (`PATCH /vehicles/{id}`)
+5. **Delete** the vehicle (`DELETE /vehicles/{id}`)
+6. **Confirm** deletion by listing all vehicles again
 
 ---
 
-## 📚 Resources
+## API Endpoints
 
-- [Postman Learning Center](https://learning.postman.com/)
-- [Postman Collection Format Docs](https://learning.postman.com/collection/v2.1.0/)
-- [JWT Introduction](https://jwt.io/introduction)
-- [HTTP Status Codes Reference](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
+| Method   | Path               | SDK Method                                  |
+|----------|--------------------|---------------------------------------------|
+| `GET`    | `/vehicles`        | `svc.get_all_vehicles()`                    |
+| `POST`   | `/vehicles`        | `svc.create_a_vehicle(request_body)`        |
+| `GET`    | `/vehicles/{id}`   | `svc.retrieve_a_vehicle(id_)`               |
+| `PATCH`  | `/vehicles/{id}`   | `svc.update_a_collection(request_body, id_)`|
+| `DELETE` | `/vehicles/{id}`   | `svc.delete_a_vehicle(id_)`                 |
 
 ---
 
-<p align="center">
-  <em>The road ahead is yours to navigate. Fire up your engines. 🚗💨🌌</em>
-</p>
+## SDK Usage (standalone)
+
+```python
+from vehicle_service_collection_sdk import VehicleServiceCollectionSdk
+from vehicle_service_collection_sdk.models import CreateAVehicleRequest
+
+sdk = VehicleServiceCollectionSdk(
+    base_url="http://localhost:3000",
+    api_key="your-api-key",   # optional
+    timeout=10_000,
+)
+svc = sdk.vehicle_service_collection_sdk
+
+# List all vehicles
+vehicles = svc.get_all_vehicles()
+
+# Create a vehicle
+new_vehicle = svc.create_a_vehicle(
+    request_body=CreateAVehicleRequest(
+        nick_name="Road Runner",
+        vin="1HGCM82633A123456",
+        make="Honda",
+        model="Accord",
+        year="2003",
+        miles=87_000,
+    )
+)
+
+# Retrieve, update, delete
+vehicle = svc.retrieve_a_vehicle(id_=new_vehicle["id"])
+svc.update_a_collection(request_body=CreateAVehicleRequest(miles=88_000), id_=new_vehicle["id"])
+svc.delete_a_vehicle(id_=new_vehicle["id"])
+```
+
+---
+
+## Running Tests
+
+The Postman QA Testing Collection can be run via the Postman CLI or Newman:
+
+```bash
+# Install Newman
+npm install -g newman
+
+# Run the QA collection
+newman run "postman/collections/Vehicle Service QA Testing Collection" \
+  --environment "postman/environments/Local.environment.yaml"
+```
+
+---
+
+## License
+
+See [LICENSE](LICENSE).

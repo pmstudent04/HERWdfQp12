@@ -1,0 +1,15 @@
+{
+  "id": "019edbf2-4fc3-73a3-9eb3-2502f3ab2b34",
+  "version": 1,
+  "name": "Template Mock",
+  "slug": "new-mock-f3ba1",
+  "isPrivate": false,
+  "protocol": "http",
+  "port": 3001,
+  "mockSrc": "./template-mock.js",
+  "autoRestartOnChange": true,
+  "logging": {
+    "level": "verbose",
+    "showBody": true
+  }
+}
