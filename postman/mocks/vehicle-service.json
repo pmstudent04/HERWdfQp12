@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Vehicle Service",
+  "slug": "vehicle-service",
+  "isPrivate": true,
+  "protocol": "http",
+  "port": 3002,
+  "mockSrc": "./vehicle-service.js",
+  "autoRestartOnChange": true,
+  "logging": {
+    "level": "verbose",
+    "showBody": true
+  },
+  "id": "019edbfc-888c-771b-a1f9-f2e3494f4766"
+}

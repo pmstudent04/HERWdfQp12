@@ -1,0 +1,9 @@
+$kind: collection
+variables:
+  baseUrl: "{{baseUrl}}"
+auth:
+  - id: 53b4c05b-702b-4da7-83c5-c47cff946c1e
+    type: apikey
+    name: apikey auth
+    credentials:
+      key: X-API-Key

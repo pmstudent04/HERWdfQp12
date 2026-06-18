@@ -1,0 +1,241 @@
+{
+  "sdkGenVersion": "1.5.0",
+  "date": "2026-06-18T18:40:12.768Z",
+  "config": {
+    "languages": [
+      "python"
+    ],
+    "deliveryMethods": [
+      "zip"
+    ],
+    "languageOptions": {
+      "python": {
+        "alwaysInitializeOptionals": false,
+        "ignoreFiles": [],
+        "liblabVersion": "2"
+      },
+      "typescript": {
+        "bundle": true,
+        "exportClassDefault": false,
+        "httpClient": "fetch",
+        "ignoreFiles": [],
+        "liblabVersion": "2",
+        "generateEnumAs": "union"
+      },
+      "go": {
+        "ignoreFiles": [],
+        "liblabVersion": "2"
+      },
+      "java": {
+        "ignoreFiles": [],
+        "liblabVersion": "2"
+      },
+      "php": {
+        "ignoreFiles": [],
+        "liblabVersion": "2"
+      },
+      "csharp": {
+        "ignoreFiles": [],
+        "liblabVersion": "2",
+        "renameIllegalModelProperties": true,
+        "useOptionalWrapper": true,
+        "validateResponses": false
+      },
+      "cli": {
+        "ignoreFiles": [],
+        "liblabVersion": "2"
+      },
+      "kotlin": {
+        "ignoreFiles": [],
+        "liblabVersion": "2"
+      },
+      "ruby": {
+        "ignoreFiles": [],
+        "liblabVersion": "2"
+      },
+      "rust": {
+        "ignoreFiles": [],
+        "liblabVersion": "2"
+      }
+    },
+    "includeWatermark": false,
+    "responseHeaders": false,
+    "sdkName": "vehicle-service-collection-sdk",
+    "sdkVersion": "1.0.0",
+    "customCode": {
+      "trackChanges": true
+    },
+    "alwaysInitializeOptionals": false,
+    "ignoreFiles": [],
+    "liblabVersion": "2",
+    "language": "python",
+    "deliveryMethod": "zip",
+    "hooks": {
+      "enabled": false,
+      "sourceDir": ""
+    },
+    "usesFormData": false,
+    "authentication": {},
+    "environmentVariables": [],
+    "fileOutput": "/tmp",
+    "inferServiceNames": false,
+    "httpLibrary": {
+      "name": "axios",
+      "packages": {},
+      "languages": [
+        "typescript"
+      ]
+    },
+    "auth": [],
+    "retry": {
+      "enabled": true,
+      "maxAttempts": 3,
+      "retryDelay": 150,
+      "maxDelay": 5000,
+      "retryDelayJitter": 50,
+      "backOffFactor": 2,
+      "httpMethodsToRetry": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH",
+        "HEAD",
+        "OPTIONS"
+      ]
+    },
+    "multiTenant": false,
+    "customQueries": {
+      "paths": [],
+      "rawQueries": [],
+      "queriesData": []
+    },
+    "devContainer": false,
+    "ai": false,
+    "includeOptionalSnippetParameters": true,
+    "specType": "postman",
+    "deprecatedOperations": {
+      "include": true
+    },
+    "multipleResponses": {
+      "enabled": false
+    }
+  },
+  "files": [
+    "src/vehicle_service_collection_sdk/models/utils/base_model.py",
+    "src/vehicle_service_collection_sdk/models/utils/base_error.py",
+    "src/vehicle_service_collection_sdk/models/utils/json_map.py",
+    "src/vehicle_service_collection_sdk/models/__init__.py",
+    "src/vehicle_service_collection_sdk/services/__init__.py",
+    "src/vehicle_service_collection_sdk/services/utils/__init__.py",
+    "src/vehicle_service_collection_sdk/__init__.py",
+    "src/vehicle_service_collection_sdk/net/__init__.py",
+    "src/vehicle_service_collection_sdk/net/headers/__init__.py",
+    "src/vehicle_service_collection_sdk/net/transport/__init__.py",
+    "src/vehicle_service_collection_sdk/net/environment/__init__.py",
+    "src/vehicle_service_collection_sdk/net/request_chain/__init__.py",
+    "src/vehicle_service_collection_sdk/net/request_chain/handlers/__init__.py",
+    "src/vehicle_service_collection_sdk/models/utils/__init__.py",
+    "src/vehicle_service_collection_sdk/services/async_/__init__.py",
+    "src/vehicle_service_collection_sdk/services/async_/utils/__init__.py",
+    "src/vehicle_service_collection_sdk/net/transport/request.py",
+    "src/vehicle_service_collection_sdk/net/transport/response.py",
+    "src/vehicle_service_collection_sdk/net/transport/api_error.py",
+    "src/vehicle_service_collection_sdk/net/transport/request_error.py",
+    "src/vehicle_service_collection_sdk/sdk.py",
+    "src/vehicle_service_collection_sdk/net/transport/serializer.py",
+    "src/vehicle_service_collection_sdk/services/utils/validator.py",
+    "src/vehicle_service_collection_sdk/services/utils/base_service.py",
+    "pyproject.toml",
+    ".gitignore",
+    "src/vehicle_service_collection_sdk/models/utils/cast_models.py",
+    "src/vehicle_service_collection_sdk/net/transport/utils.py",
+    "install.sh",
+    "install.cmd",
+    "examples/install.sh",
+    "examples/install.cmd",
+    "src/vehicle_service_collection_sdk/net/headers/base_header.py",
+    "src/vehicle_service_collection_sdk/net/headers/api_key_auth.py",
+    "src/vehicle_service_collection_sdk/net/environment/environment.py",
+    "src/vehicle_service_collection_sdk/net/request_chain/request_chain.py",
+    "src/vehicle_service_collection_sdk/net/request_chain/handlers/base_handler.py",
+    "src/vehicle_service_collection_sdk/net/request_chain/handlers/http_handler.py",
+    "src/vehicle_service_collection_sdk/net/request_chain/handlers/retry_handler.py",
+    "examples/sample.py",
+    "src/vehicle_service_collection_sdk/services/utils/default_headers.py",
+    "documentation/snippets/snippets.json",
+    "documentation/models/CreateAVehicleRequest.md",
+    "src/vehicle_service_collection_sdk/models/utils/one_of_base_model.py",
+    "src/vehicle_service_collection_sdk/services/async_/utils/to_async.py",
+    "src/vehicle_service_collection_sdk/services/async_/vehicle_service_collection_sdk.py",
+    "src/vehicle_service_collection_sdk/sdk_async.py",
+    "src/vehicle_service_collection_sdk/models/utils/sentinel.py",
+    ".env.example",
+    "examples/.env.example",
+    "src/vehicle_service_collection_sdk/net/sdk_config.py",
+    "src/vehicle_service_collection_sdk/models/create_a_vehicle_request.py",
+    "documentation/services/VehicleServiceCollectionSdkService.md",
+    "src/vehicle_service_collection_sdk/services/vehicle_service_collection_sdk.py",
+    "README.md",
+    "PyPI_README.md"
+  ],
+  "fileHashes": {
+    ".env.example": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    ".gitignore": "6bbf1931dedfa978c086f704675227391491eeb602840bea6d83e20394768b77",
+    "PyPI_README.md": "c46d2415dd3008c1821b82d9921e879574383392f83854b75a27cbcfbebdf636",
+    "README.md": "00c14b1c57f875ee2ae792cbafb61c6edaef2188ee6da215547b29b5240b3b26",
+    "documentation/models/CreateAVehicleRequest.md": "102aff0a13816b17fa4bdeacad33ed2429f8b1bc30e3c0ba5fb2c76452bc3673",
+    "documentation/services/VehicleServiceCollectionSdkService.md": "b6530e1c84f9155f68a9cf764792ba6e658cd5e9537748f437bc04f55482d45d",
+    "documentation/snippets/snippets.json": "db0a4dedbf743b3db3e720ad2289b1d65434e8bf8a86d4ac23c311c0a59c2641",
+    "examples/.env.example": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "examples/install.cmd": "b02926d3d1801c100000e30020b952f5e27e731f9dd4efc642c11afa7f433326",
+    "examples/install.sh": "e15777198e6cc9400b0002a433ab5216af10156138b71e1814d119c2cf5c795a",
+    "examples/sample.py": "a959460e1588213cb69ae863a26c92f8c8f0c1d6205b35e570352b9667885fad",
+    "install.cmd": "c0a8b468acef91f10c751fadabd9ebb9858517ce57c4dd906b4c4eb089167388",
+    "install.sh": "df981c78b9cc2834db010e7aa03fecc57b1a13001d8e7ee8c8c7b7e61c888d89",
+    "prettier.config.js": "2fe33fda52344779fcf235afa8152cfd356880dc3161da09403dc26231bc72d9",
+    "pyproject.toml": "a495d090774af6fb2e4073b7a2405c8f2105a3f33f71068f4b6ed4f7835cf849",
+    "src/vehicle_service_collection_sdk/__init__.py": "b57ac351b470c8acd92e74028dd213453c9c4123e53617098fb5b18b4982d67f",
+    "src/vehicle_service_collection_sdk/models/__init__.py": "7d5d5b696eb06367ee3706e215b71c5668744bead799fa73c5fe80a1eedad4e8",
+    "src/vehicle_service_collection_sdk/models/create_a_vehicle_request.py": "7b5f3e280ae509d35dda406b2948d7d141178cda6afcd920e018ef34b5fcf739",
+    "src/vehicle_service_collection_sdk/models/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/vehicle_service_collection_sdk/models/utils/base_error.py": "dd6e081bb478edba5c93940540ff33ce9880b671b45b90f0f1fc2cc81cce1453",
+    "src/vehicle_service_collection_sdk/models/utils/base_model.py": "9401a383373d07378da754091de732cd2722dc202ea13bc792a7b802b141db86",
+    "src/vehicle_service_collection_sdk/models/utils/cast_models.py": "65c2a5043fa0178bee0063c944b74d6e24bcbbc77f13716029d0318ab18a24e6",
+    "src/vehicle_service_collection_sdk/models/utils/json_map.py": "14f2b84ad1a0f95098cfc8cbd8dad350995eb4995547d67096fad10b6d08f8c7",
+    "src/vehicle_service_collection_sdk/models/utils/one_of_base_model.py": "5c9d51db7bf2671b50ba7281cd73fac0ae899718fec2511a997063e9932549e6",
+    "src/vehicle_service_collection_sdk/models/utils/sentinel.py": "e52b9ac51a9898f65230fb009b60a809e72f646c559ca78d615931b0c0dae466",
+    "src/vehicle_service_collection_sdk/net/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/vehicle_service_collection_sdk/net/environment/__init__.py": "0c5ed4bcd5c7423b21f2029436abc728a0f5d223e7467344784bd47afd1cdec0",
+    "src/vehicle_service_collection_sdk/net/environment/environment.py": "379d25d7285c7832442d45f83a2cd4f4fac695460a90d50948dec0d2b5acc069",
+    "src/vehicle_service_collection_sdk/net/headers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/vehicle_service_collection_sdk/net/headers/api_key_auth.py": "00ecec4b7b86df72a7166c7a50e266945b9077f0888cf610c2762baa7db6886c",
+    "src/vehicle_service_collection_sdk/net/headers/base_header.py": "0c40412e64e8c34317a13663ddee36137d31b0dbbea38c5eb07ef146f70fe466",
+    "src/vehicle_service_collection_sdk/net/request_chain/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/vehicle_service_collection_sdk/net/request_chain/handlers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/vehicle_service_collection_sdk/net/request_chain/handlers/base_handler.py": "5ff9cdc332de0131ce8e4b5052530b28c863eb9f381ece0f145da3b2cbf20fa5",
+    "src/vehicle_service_collection_sdk/net/request_chain/handlers/http_handler.py": "a736865ee8e8585b67595af46e791fb8d610cac12522b9f61ed73c38425d5e13",
+    "src/vehicle_service_collection_sdk/net/request_chain/handlers/retry_handler.py": "ec6703c6299aaacca84e009a38aed8b8f498b004922154ca3c17fcdbd0208378",
+    "src/vehicle_service_collection_sdk/net/request_chain/request_chain.py": "b21ebb0d8f8018887332570ac4610f16e7268dca0b2e73408a724901165bace4",
+    "src/vehicle_service_collection_sdk/net/sdk_config.py": "5d05fdd7388c0a0c5f4d78608a215eaf28a4f27277130be4882374e92efd73da",
+    "src/vehicle_service_collection_sdk/net/transport/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/vehicle_service_collection_sdk/net/transport/api_error.py": "6df36d8aa330fd3b8aca0b34cc525ad4f131e55fe9fffa14e6d690b168400d7b",
+    "src/vehicle_service_collection_sdk/net/transport/request.py": "d04b817c76eee3b345c2c97db44223c1475ad55599faaa3cebb2a8b39b026eba",
+    "src/vehicle_service_collection_sdk/net/transport/request_error.py": "962c1e627288694eb31644f85474f32a540367c382b34119e74adfc52d7fdf06",
+    "src/vehicle_service_collection_sdk/net/transport/response.py": "27b0834b80f907aab8a7d2c91e4e6c6646fdad69ce67eece63c8af8cc8bcc4a1",
+    "src/vehicle_service_collection_sdk/net/transport/serializer.py": "0d9fa73191b55263684289a2cc5591cb43202dff5e50394de79c10414f5e58f2",
+    "src/vehicle_service_collection_sdk/net/transport/utils.py": "734ea9f9838b85ca9a0b7d8d82c65b56f73324fb02bd9693a60f1b54e4f085da",
+    "src/vehicle_service_collection_sdk/sdk.py": "86a836d4b04caed8084377b5f4f2baad211107583b1a4c902e51788f0001a060",
+    "src/vehicle_service_collection_sdk/sdk_async.py": "98352976a8e04456d925284feceaaaf2f78710cd28e5791d16f9568e4137de85",
+    "src/vehicle_service_collection_sdk/services/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/vehicle_service_collection_sdk/services/async_/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/vehicle_service_collection_sdk/services/async_/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/vehicle_service_collection_sdk/services/async_/utils/to_async.py": "2cb85fd85bcfa814b70ca92e47479d3e486e2e48ec266fc74694854f3965c582",
+    "src/vehicle_service_collection_sdk/services/async_/vehicle_service_collection_sdk.py": "9acaf6230132a30ff0ff677d20ffe83d067c39180e61ae4a0affde110372df8a",
+    "src/vehicle_service_collection_sdk/services/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/vehicle_service_collection_sdk/services/utils/base_service.py": "08c72b3b1b40e466e82b2ddb81e8d3d24fcff958ac630b852f610f9029b6d4ee",
+    "src/vehicle_service_collection_sdk/services/utils/default_headers.py": "8b2763f889d8da9febef2c1f8d846177aff0faf03e8978e91c0b18d8811bdf6b",
+    "src/vehicle_service_collection_sdk/services/utils/validator.py": "25e2c20d761d6a8528b4df98545c596e9c309d448e502836f29b0a74e47727ff",
+    "src/vehicle_service_collection_sdk/services/vehicle_service_collection_sdk.py": "613489b2ca3c8fb7474ac4cfee19a0b1c76a6d94f9dc9a9f4e2ef6c0bd3e00fe"
+  }
+}
